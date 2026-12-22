@@ -35,6 +35,9 @@ The goal of this project is to turn raw sales data into clear, actionable insigh
 2. Open it in **Microsoft Power BI Desktop**.
 3. Use the interactive slicers and filters on the dashboard to explore sales by time period, city, and category.
 
+## Dataset
+- **Dataset:** [Swiggy Raw Sales Data](data/swiggy_sales_raw.xlsx)
+
 ## Author
 
 **Aditya Singh**
