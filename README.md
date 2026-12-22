@@ -1,5 +1,4 @@
-# Swiggy-Sales-Powerbi-Dashboard
-Interactive Power BI sales analytics dashboard for Swiggy data covering ETL, revenue trends, and regional performance.
+
 # Swiggy Sales Dashboard | Power BI
 
 An end-to-end data analytics project built using **Swiggy sales data**. The project covers the complete ETL workflow—data cleaning, transformation, and loading—followed by an interactive **Power BI** dashboard to analyze revenue, order trends, and regional performance.
