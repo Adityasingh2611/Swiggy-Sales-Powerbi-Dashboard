@@ -1,42 +1,39 @@
-
 # Swiggy Sales Dashboard | Power BI
 
-An end-to-end data analytics project built using **Swiggy sales data**. The project covers the complete ETL workflow—data cleaning, transformation, and loading—followed by an interactive **Power BI** dashboard to analyze revenue, order trends, and regional performance.
+An end-to-end data analytics project built using **Swiggy sales data**. It covers the full ETL workflow—data cleaning, transformation, and loading—followed by an interactive **Power BI** dashboard to track revenue, orders, and regional performance.
 
-## Dashboard Preview
+## Repository Files
 
-## Project Overview
-
-The goal of this project is to turn raw sales data into clear, actionable insights through interactive visualizations. Stakeholders can use this dashboard to monitor business performance and identify top-performing markets and categories.
+- **Raw Dataset:** `Swiggy_Analysis_Dataset.xlsx`
+- **Power BI Report:** `swiggy_sales_dashboard.pbix.pbix`
+- **Documentation:** `README.md`
 
 ## Key KPIs & Metrics
 
 - **Total Sales / Revenue:** Overall gross sales performance.
-- **Total Orders:** Volume of orders across the selected period.
+- **Total Orders:** Order volume across the selected timeframe.
 - **Average Order Value (AOV):** Average spend per order.
-- **Top Cities & Categories:** Breakdown of highest-contributing locations and food categories.
-- **Sales Trends:** Time-based patterns to highlight peak periods and growth trends.
+- **Top Cities & Categories:** Breakdown of highest-contributing markets and segments.
+- **Sales Trends:** Time-based patterns highlighting peak periods and growth.
 
 ## ETL Process
 
-1. **Data Cleaning:** Removed duplicates, handled missing/null values, and fixed inconsistent formatting.
-2. **Data Transformation:** Standardized text fields, formatted date/time columns, and created calculated columns and DAX measures for KPI tracking.
-3. **Data Loading & Modeling:** Loaded the transformed dataset into Power BI, established table relationships, and built interactive visuals with slicers and filters.
+1. **Data Cleaning:** Handled missing/null values, removed duplicates, and standardized formatting.
+2. **Data Transformation:** Normalized text fields, parsed date/time columns, and created calculated columns and DAX measures.
+3. **Data Loading & Modeling:** Loaded the dataset into Power BI, configured relationships, and built interactive visuals with slicers.
 
 ## Tools Used
 
-- **Microsoft Power BI Desktop** (Data Modeling, DAX, Dashboarding)
-- **Power Query** (Data Cleaning & Transformation)
-- **GitHub** (Version Control & Project Hosting)
+- **Microsoft Power BI Desktop** (Modeling, DAX, Dashboarding)
+- **Power Query** (Cleaning & Transformation)
+- **Microsoft Excel** (Source Dataset)
+- **GitHub** (Version Control)
 
-## How to View the Project
+## How to View the Dashboard
 
-1. Download the `.pbix` file from this repository.
+1. Download `swiggy_sales_dashboard.pbix.pbix` from this repository.
 2. Open it in **Microsoft Power BI Desktop**.
-3. Use the interactive slicers and filters on the dashboard to explore sales by time period, city, and category.
-
-## Dataset
-- **Dataset:** [Swiggy Raw Sales Data](data/swiggy_sales_raw.xlsx)
+3. Use the slicers and filters to explore sales by period, city, and category.
 
 ## Author
 
