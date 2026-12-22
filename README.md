@@ -38,3 +38,4 @@ The goal of this project is to turn raw sales data into clear, actionable insigh
 ## Author
 
 **Aditya Singh**
+https://www.linkedin.com/in/aditya-singh-b52691236/
